@@ -1,0 +1,12 @@
+{
+  "name": "brscale",
+  "description": "Plugins da BRScale para a comunidade.",
+  "owner": { "name": "Bruno Rodrigues" },
+  "plugins": [
+    {
+      "name": "brscale-sdd",
+      "source": "./",
+      "description": "SPEC e ADR no perfil BRScale: requisitos com identificador, decisões registradas antes do código e verificação de consistência."
+    }
+  ]
+}

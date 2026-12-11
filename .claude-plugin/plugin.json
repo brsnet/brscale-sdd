@@ -1,0 +1,8 @@
+{
+  "name": "brscale-sdd",
+  "version": "0.1.0",
+  "description": "SPEC e ADR no perfil BRScale: requisitos com identificador, decisões registradas antes do código e verificação de consistência.",
+  "author": { "name": "Bruno Rodrigues" },
+  "license": "MIT",
+  "keywords": ["adr", "spec", "sdd", "spec-driven", "arquitetura", "documentacao", "pt-br"]
+}
